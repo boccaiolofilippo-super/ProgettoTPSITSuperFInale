@@ -16,12 +16,16 @@
         <div class="container">
             <nav>
                 <a href="index.html" class="logo">🌿 FitFlow</a>
+                
+                <input type="checkbox" id="menu-toggle" style="display:none;">
+                <label for="menu-toggle" class="hamburger-icon">☰</label>
+
                 <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="chi_siamo.html">Chi Siamo</a></li>
                     <li><a href="servizi.html">Prodotti/Servizi</a></li>
                     <li><a href="contatti.html">Contatti</a></li>
-                   
+                    <li><a href="powered.html">Powered By</a></li>
                     <li><a href="login.html" class="btn" style="padding: 0.5rem 1rem;">Accedi</a></li>
                 </ul>
             </nav>
@@ -45,13 +49,16 @@
 
                         <div class="form-group">
                             <label for="login-password">Password</label>
-                            <input type="password" id="login-password" name="login-password" required>
+                            
+                            <input type="password" id="login-password" name="login-password" 
+                                   pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$"
+                                   title="La password deve contenere almeno 8 caratteri, una maiuscola, una minuscola, un numero e un carattere speciale (@$!%*?&)" required>
                         </div>
 
                         <button type="submit" class="btn" style="width: 100%; background-color: var(--accent-color);">Accedi</button>
                         
-                        <p style="margin-top: 1rem; text-align: center; font-size: 0.9rem;">
-                            Non hai un account? <a href="#" style="color: var(--accent-color);">Registrati qui</a>
+                        <p style="margin-top: 16px; text-align: center; font-size: 15px;">
+                            Non hai un account? <a href="registrazione.html" style="color: var(--accent-color);">Registrati qui</a>
                         </p>
                     </form>
                 </div>
@@ -62,7 +69,7 @@
     <footer>
         <div class="container">
             <p>&copy; 1944 FitFlow Wellness Studio. Tutti i diritti riservati a Balachia.</p>
-            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Progetto a scopo di lucro(ezia) - Web Gambler Course</p>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Progetto a scopo di lucro - Web Gambler Course</p>
         </div>
     </footer>
 </body>

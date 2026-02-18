@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registrazione Utente FitFlow">
+    <title>Registrazione | FitFlow</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">🌿 FitFlow</a>
+                
+                
+                <input type="checkbox" id="menu-toggle" style="display:none;">
+                <label for="menu-toggle" class="hamburger-icon">☰</label>
+
+              
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="chi_siamo.html">Chi Siamo</a></li>
+                    <li><a href="servizi.html">Prodotti/Servizi</a></li>
+                    <li><a href="contatti.html">Contatti</a></li>
+                    <li><a href="powered.html">Powered By</a></li>
+                    <li><a href="login.html" class="btn" style="padding: 0.5rem 1rem;">Accedi</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEZIONE REGISTRAZIONE -->
+        <section id="register">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Crea un Account</h2>
+                    <p>Unisciti alla community di FitFlow.</p>
+                </div>
+
+                <div class="form-box" style="border-top: 5px solid var(--primary-color);">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="reg-name">Nome Completo</label>
+                         
+                            <input type="text" id="reg-name" name="reg-name" placeholder="Mario Rossi" 
+                                   pattern="^[A-Z][a-z]+\s[A-Z][a-z]+(\s[A-Z][a-z]+)*$" 
+                                   title="Inserisci Nome e Cognome iniziando con la lettera maiuscola (es. Mario Rossi)" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reg-email">Email</label>
+                            <input type="email" id="reg-email" name="reg-email" placeholder="esempio@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reg-password">Password</label>
+                           
+                            <input type="password" id="reg-password" name="reg-password" 
+                                   pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$"
+                                   title="La password deve contenere almeno 8 caratteri, una maiuscola, una minuscola, un numero e un carattere speciale (@$!%*?&)" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirm-password">Conferma Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" required>
+                        </div>
+
+                        <button type="submit" class="btn" style="width: 100%;">Registrati</button>
+                        
+                        <p style="margin-top: 1rem; text-align: center; font-size: 0.9rem;">
+                            Hai già un account? <a href="login.html" style="color: var(--primary-color);">Accedi qui</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 1944 FitFlow Wellness Studio. Tutti i diritti riservati a Balachia.</p>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Progetto a scopo di lucro - Web Gambler Course</p>
+        </div>
+    </footer>
+</body>
+</html>

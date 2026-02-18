@@ -1,4 +1,3 @@
-
 /*1. VARIABILI E RESET*/
 :root {
     --primary-color: #2e7d32;   
@@ -48,13 +47,13 @@ img {
 
 .text-center {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 32px;
 }
 
 .section-title {
-    font-size: 2.5rem;
+    font-size: 40px;
     color: var(--primary-color);
-    margin-bottom: 0.5rem;
+    margin-bottom: 8px;
 }
 
 .bg-alt {
@@ -65,13 +64,12 @@ section {
     padding: 60px 0;
 }
 
-/* Regola specifica per mettere gli elementi affiancati */
 .grid-container, 
 .grid {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 2rem;
+    gap: 32px;
 }
 
 /*3. HEADER E NAVIGAZIONE*/
@@ -81,7 +79,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 1rem 0;
+    padding: 16px 0;
 }
 
 nav {
@@ -91,7 +89,7 @@ nav {
 }
 
 .logo {
-    font-size: 1.5rem;
+    font-size: 24px;
     font-weight: bold;
     color: var(--primary-color);
 }
@@ -112,15 +110,52 @@ nav {
     color: var(--primary-color);
 }
 
-/* dispositivi mobili */
+/* HAMBURGER MENU  */
+#menu-toggle, .hamburger-icon {
+    display: none;
+}
+
 @media (max-width: 768px) {
+   
     nav {
-        flex-direction: column;
-        gap: 1rem;
+        flex-direction: row; 
+        flex-wrap: wrap;
     }
+
+    .hamburger-icon {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        color: var(--primary-color);
+        order: 2;
+    }
+
     .nav-links {
+        display: none;
         flex-direction: column;
-        gap: 0.5rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-light);
+        box-shadow: var(--shadow);
+        padding: 20px 0;
+        gap: 0;
+        order: 3; 
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links li a {
+        padding: 15px;
+        display: block;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
     }
 }
 
@@ -129,29 +164,27 @@ nav {
     display: inline-block;
     background-color: var(--primary-color);
     color: var(--text-light);
-    padding: 0.7rem 1.5rem;
+    padding: 11px 24px;
     border-radius: var(--radius);
     transition: background 0.3s;
     border: none;
     cursor: pointer;
-    font-size: 1rem;
+    font-size: 16px;
 }
 
 .btn:hover {
     background-color: var(--secondary-color);
 }
 
-/* Stile per l'articolo nella Home */
 .hero-article {
     background: #fff;
-    padding: 2rem;
+    padding: 32px;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     max-width: 800px;
     margin: 0 auto;
 }
 
-/* Cards */
 .card {
     background: var(--bg-light);
     border-radius: var(--radius);
@@ -161,10 +194,9 @@ nav {
     transition: transform 0.3s;
     display: flex;
     flex-direction: column;
-    text-align: left; /* Reset allineamento testo nelle card */
+    text-align: left;
 }
 
-/* Eccezione: Centra il testo nelle card se il contenitore è text-center o se serve */
 #powered .card {
     text-align: center;
 }
@@ -180,32 +212,31 @@ nav {
 }
 
 .card-content {
-    padding: 1.5rem;
+    padding: 24px;
     flex-grow: 1;
 }
 
 .card-title {
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
+    font-size: 20px;
+    margin-bottom: 8px;
     color: var(--text-dark);
 }
 
 .card-subtitle {
     display: block;
-    font-size: 0.9rem;
+    font-size: 14.5px;
     color: #777;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
     font-style: italic;
 }
 
-
 .intensity {
     display: inline-block;
-    padding: 0.25rem 0.5rem;
+    padding: 4px 8px;
     border-radius: 4px;
-    font-size: 0.8rem;
+    font-size: 13px;
     font-weight: bold;
-    margin-top: 1rem;
+    margin-top: 16px;
 }
 
 .intensity.low {
@@ -223,36 +254,36 @@ nav {
     max-width: 500px;
     margin: 0 auto;
     background: var(--bg-light);
-    padding: 2rem;
+    padding: 32px;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
 }
 
 .form-group {
-    margin-bottom: 1.5rem;
+    margin-bottom: 24px;
 }
 
 .form-group label {
     display: block;
-    margin-bottom: 0.5rem;
+    margin-bottom: 8px;
     font-weight: 500;
 }
 
 .form-group input,
 .form-group textarea {
     width: 100%;
-    padding: 0.75rem;
+    padding: 12px;
     border: 1px solid #ddd;
     border-radius: var(--radius);
     font-family: inherit;
-    font-size: 1rem;
+    font-size: 16px;
 }
 
-/*  6. FOOTER */
+/* 6. FOOTER */
 footer {
     background-color: var(--text-dark);
     color: var(--text-light);
     text-align: center;
-    padding: 2rem 0;
-    margin-top: 3rem;
+    padding: 32px 0;
+    margin-top: 48px;
 }

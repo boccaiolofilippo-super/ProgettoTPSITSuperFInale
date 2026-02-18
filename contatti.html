@@ -16,11 +16,16 @@
         <div class="container">
             <nav>
                 <a href="index.html" class="logo">🌿 FitFlow</a>
+                
+                <input type="checkbox" id="menu-toggle" style="display:none;">
+                <label for="menu-toggle" class="hamburger-icon">☰</label>
+
                 <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="chi_siamo.html">Chi Siamo</a></li>
                     <li><a href="servizi.html">Prodotti/Servizi</a></li>
                     <li><a href="contatti.html" class="active">Contatti</a></li>
+                    <li><a href="powered.html">Powered By</a></li>
                     <li><a href="login.html" class="btn" style="padding: 0.5rem 1rem;">Accedi</a></li>
                 </ul>
             </nav>
@@ -39,7 +44,10 @@
                     <form action="#" method="POST">
                         <div class="form-group">
                             <label for="name">Nome Completo</label>
-                            <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+                            
+                            <input type="text" id="name" name="name" placeholder="Mario Rossi" 
+                                   pattern="^[A-Z][a-z]+\s[A-Z][a-z]+(\s[A-Z][a-z]+)*$" 
+                                   title="Inserisci Nome e Cognome iniziando con la lettera maiuscola (es. Mario Rossi)" required>
                         </div>
 
                         <div class="form-group">
@@ -62,7 +70,7 @@
     <footer>
         <div class="container">
             <p>&copy; 1944 FitFlow Wellness Studio. Tutti i diritti riservati a Balachia.</p>
-            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Progetto a scopo di lucro(ezia) - Web Gambler Course</p>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Progetto a scopo di lucro - Web Gambler Course</p>
         </div>
     </footer>
 </body>
